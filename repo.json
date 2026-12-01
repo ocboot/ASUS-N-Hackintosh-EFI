@@ -1,0 +1,35 @@
+{
+  "repo": "ASUS-N-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ASUS N",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS N (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "asus"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ASUS/N/N501JW UX501JW ROG G501JW",
+      "slug": "asus-n501jw-ux501jw-rog-g501jw-efi",
+      "title_en": "ASUS N501JW UX501JW ROG G501JW",
+      "folder": "ASUS-N501JW-UX501JW-ROG-G501JW",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/N/N551JW JM JK N751JW ROG G551JW GL551JW.",
+      "slug": "asus-n551jw-jm-jk-n751jw-rog-g551jw-gl551jw-efi",
+      "title_en": "ASUS N551JW JM JK N751JW ROG G551JW GL551JW",
+      "folder": "ASUS-N551JW-JM-JK-N751JW-ROG-G551JW-GL551JW",
+      "version": "1.0.8"
+    }
+  ]
+}
