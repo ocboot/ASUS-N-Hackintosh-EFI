@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **ASUS N501JW UX501JW ROG G501JW** — [EFI Download](https://github.com/ocboot/ASUS-N-Hackintosh-EFI/releases/download/latest/ASUS-N501JW-UX501JW-ROG-G501JW-EFI.7z) · [Details](https://ocboot.com/asus-n501jw-ux501jw-rog-g501jw-efi/)
-- **ASUS N551JW JM JK N751JW ROG G551JW GL551JW** — [EFI Download](https://github.com/ocboot/ASUS-N-Hackintosh-EFI/releases/download/latest/ASUS-N551JW-JM-JK-N751JW-ROG-G551JW-GL551JW-EFI.7z) · [Details](https://ocboot.com/asus-n551jw-jm-jk-n751jw-rog-g551jw-gl551jw-efi/)
+- **ASUS N501JW UX501JW ROG G501JW** — [EFI Download](https://github.com/ocboot/ASUS-N-Hackintosh-EFI/releases/download/latest/ASUS-N501JW-UX501JW-ROG-G501JW-EFI.7z) · [Details](https://ocboot.com/asus-n501jw-ux501jw-rog-g501jw-hackintosh-efi/)
+- **ASUS N551JW JM JK N751JW ROG G551JW GL551JW** — [EFI Download](https://github.com/ocboot/ASUS-N-Hackintosh-EFI/releases/download/latest/ASUS-N551JW-JM-JK-N751JW-ROG-G551JW-GL551JW-EFI.7z) · [Details](https://ocboot.com/asus-n551jw-jm-jk-n751jw-rog-g551jw-gl551jw-hackintosh-efi/)
 
 ## Installation Guide
 
